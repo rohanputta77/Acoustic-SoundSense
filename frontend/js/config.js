@@ -4,7 +4,8 @@
  * Vercel), set this to the backend's stable HTTPS origin, with no trailing slash.
  * Example: window.SOUNDSENSE_API_BASE = 'https://api.example.com';
  */
-window.SOUNDSENSE_API_BASE = window.SOUNDSENSE_API_BASE || 'https://messaging-controlling-str-unit.trycloudflare.com';
+var isLocalBackend = (window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost') && window.location.port === '3001';
+window.SOUNDSENSE_API_BASE = isLocalBackend ? '' : (window.SOUNDSENSE_API_BASE || 'https://unlimited-aye-guns-journey.trycloudflare.com');
 
 (function configureBackendRequests() {
   var base = String(window.SOUNDSENSE_API_BASE || '').replace(/\/+$/, '');
