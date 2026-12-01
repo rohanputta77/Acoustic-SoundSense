@@ -5,7 +5,7 @@
  * Example: window.SOUNDSENSE_API_BASE = 'https://api.example.com';
  */
 var isLocalBackend = (window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost') && window.location.port === '3001';
-window.SOUNDSENSE_API_BASE = isLocalBackend ? '' : (window.SOUNDSENSE_API_BASE || ' https://triple-fool-gpl-broadband.trycloudflare.com');
+window.SOUNDSENSE_API_BASE = isLocalBackend ? '' : (window.SOUNDSENSE_API_BASE || 'https://used-shared-theorem-tuesday.trycloudflare.com');
 
 (function configureBackendRequests() {
   var base = String(window.SOUNDSENSE_API_BASE || '').replace(/\/+$/, '');
